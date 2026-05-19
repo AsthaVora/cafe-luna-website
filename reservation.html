@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ᒪᑌᑎᗩ| Reservation</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #0c0f0e;
+      color: #fff;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    h1 {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .reservation-section {
+      padding: 80px 0;
+    }
+
+    .form-control {
+      background-color: #151a18;
+      border: 1px solid #2a2f2d;
+      color: #fff;
+    }
+
+    .form-control:focus {
+      background-color: #151a18;
+      color: #fff;
+      border-color: #2e5f4f;
+      box-shadow: none;
+    }
+
+    .btn-custom {
+      background-color: #2e5f4f;
+      color: #fff;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #3a7b66;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="file:///D:/AWD/project/problem%20sheet/Q2/index.html">ᒪᑌᑎᗩ</a>
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="file:///D:/AWD/project/problem%20sheet/Q2/menu.html">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="file:///D:/AWD/project/problem%20sheet/Q2/reservation.html?">Reservation</a></li>
+<li class="nav-item"><a class="nav-link" href="file:///D:/AWD/project/problem%20sheet/Q2/gallary.html">Gallery</a></li>
+</ul>
+</div>
+</nav>
+
+<div class="container reservation-section">
+  <div class="text-center mb-5">
+    <span class="text-muted">04.</span>
+    <h1>Reserve a Table</h1>
+    <p class="text-secondary">Book your perfect moment</p>
+  </div>
+
+  <form class="row g-4 needs-validation" novalidate>
+    <div class="col-md-6">
+      <input type="text" class="form-control" placeholder="Your Name" required>
+    </div>
+
+    <div class="col-md-6">
+      <input type="email" class="form-control" placeholder="Email Address" required>
+    </div>
+
+    <div class="col-md-4">
+      <input type="date" class="form-control" required>
+    </div>
+
+    <div class="col-md-4">
+      <input type="time" class="form-control" required>
+    </div>
+
+    <div class="col-md-4">
+      <input type="number" class="form-control" placeholder="Guests" required>
+    </div>
+
+    <div class="col-12 text-center">
+      <button class="btn btn-custom px-5">Book Now</button>
+    </div>
+  </form>
+</div>
+
+</body>
+</html>

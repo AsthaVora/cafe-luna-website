@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ᒪᑌᑎᗩ | Menu</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body{
+  background:#0c0f0e;
+  color:#eaeaea;
+  font-family:'Poppins',sans-serif;
+}
+
+h1,h5{
+  font-family:'Playfair Display',serif;
+}
+
+.menu-section{
+  padding:80px 0;
+}
+
+.menu-category{
+  background:#1a1f1d;
+  padding:20px;
+  border-radius:10px;
+}
+
+.menu-category button{
+  width:100%;
+  background:none;
+  border:none;
+  color:#bbb;
+  padding:15px;
+  text-align:left;
+  border-bottom:1px solid #2a2f2d;
+  font-size:18px;
+  transition:.3s;
+}
+
+.menu-category button.active,
+.menu-category button:hover{
+  background:#2e5f4f;
+  color:#fff;
+}
+
+.menu-item{
+  background:#151a18;
+  padding:22px;
+  border-radius:10px;
+  margin-bottom:18px;
+}
+
+.menu-price{
+  color:#8fd3b6;
+  font-weight:bold;
+}
+
+.menu-desc{
+  color:#aaa;
+  font-size:14px;
+}
+
+.menu-content{
+  display:none;
+}
+
+.menu-content.active{
+  display:block;
+}
+</style>
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="file:///D:/AWD/project/problem%20sheet/Q2/index.html">ᒪᑌᑎᗩ</a>
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="file:///D:/AWD/project/problem%20sheet/Q2/menu.html">Menu</a></li>
+<li class="nav-item"><a class="nav-link" href="file:///D:/AWD/project/problem%20sheet/Q2/reservation.html?">Reservation</a></li>
+<li class="nav-item"><a class="nav-link" href="file:///D:/AWD/project/problem%20sheet/Q2/gallary.html">Gallery</a></li>
+
+</ul>
+</div>
+</nav>
+
+<div class="container menu-section">
+  <div class="row">
+
+    <!-- LEFT -->
+    <div class="col-md-4">
+      <span class="text-muted">02.</span>
+      <h1>Our Menu</h1>
+
+      <div class="menu-category mt-4">
+        <button class="active" data-target="signature">01.Appetizers</button>
+        <button data-target="pastries">02. Main Course,</button>
+        <button data-target="treats">03. Desserts</button>
+      </div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-md-8">
+
+      <!-- Signature -->
+      <div class="menu-content active" id="signature">
+        <div class="menu-item d-flex justify-content-between">
+          <div>
+            <h5>Truffle Mushroom Bruschetta</h5>
+            <p class="menu-desc">Toasted artisan bread topped with sautéed mushrooms, truffle oil, and fresh herbs.</p>
+          </div>
+          <div class="menu-price">₹320</div>
+        </div>
+
+        <div class="menu-item d-flex justify-content-between">
+          <div>
+            <h5>Smoked Cheese Croquettes</h5>
+            <p class="menu-desc">Golden-fried croquettes filled with creamy smoked cheese and subtle spices.</p>
+          </div>
+          <div class="menu-price">₹350</div>
+        </div>
+      </div>
+	  
+	 
+
+	  
+	  
+
+      <!-- Pastries -->
+      <div class="menu-content" id="pastries">
+        <div class="menu-item d-flex justify-content-between">
+          <div>
+            <h5>Mushroom Risotto</h5>
+            <p class="menu-desc">Creamy Italian rice cooked slowly with mushrooms and parmesan.</p>
+          </div>
+          <div class="menu-price">₹400</div>
+        </div>
+
+        <div class="menu-item d-flex justify-content-between">
+          <div>
+            <h5>Aglio e Olio</h5>
+            <p class="menu-desc">Classic Italian spaghetti sautéed with garlic, olive oil, chili flakes, and herbs.</p>
+          </div>
+          <div class="menu-price">₹370</div>
+        </div>
+      </div>
+
+      <!-- Treats -->
+      <div class="menu-content" id="treats">
+        <div class="menu-item d-flex justify-content-between">
+          <div>
+            <h5>Cheesecake</h5>
+            <p class="menu-desc">Creamy classic cheesecake</p>
+          </div>
+          <div class="menu-price">₹280</div>
+        </div>
+
+        <div class="menu-item d-flex justify-content-between">
+          <div>
+            <h5>Chocolate Lava Cake</h5>
+            <p class="menu-desc">Warm cake with molten center</p>
+          </div>
+          <div class="menu-price">₹250</div>
+        </div>
+      </div>
+	  
+
+	  
+	  
+
+    </div>
+  </div>
+</div>
+
+<script>
+const buttons = document.querySelectorAll(".menu-category button");
+const contents = document.querySelectorAll(".menu-content");
+
+buttons.forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    buttons.forEach(b=>b.classList.remove("active"));
+    contents.forEach(c=>c.classList.remove("active"));
+
+    btn.classList.add("active");
+    document.getElementById(btn.dataset.target).classList.add("active");
+  });
+});
+</script>
+
+</body>
+</html>
